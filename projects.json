@@ -3,8 +3,8 @@
     "id": "Plant-Coffee-Machine",
     "file": "projects/template.html?id=Plant-Coffee-Machine",
     "title": {
-      "nl": "Plant koffiemachine",
-      "en": "Plant coffee machine"
+      "nl": "Plantenterrarium",
+      "en": "Plant terrarium"
     },
     "description": {
       "nl": "Een oude koffiemachine omgebouwd naar een omgevings data collector met een plant.    Work in progress.",
